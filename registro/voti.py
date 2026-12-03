@@ -1,0 +1,1 @@
+"""Gestione dei voti scolastici."""
